@@ -1,0 +1,37 @@
+# dataset.yaml - YOLO Dataset Configuration File
+
+# Paths to dataset splits (relative to this file)
+path: D:/Y3S2 Computer Vision/Workspace/CW/custom_dataset # root dataset directory
+train: train/images  # training images
+val: val/images      # validation images
+test: test/images    # test images (optional)
+
+# Class names
+names:
+  0: Hawkster
+  1: Barbarian
+  2: Thief
+  3: Industrialist
+  4: Bat
+  5: Troll
+
+# YOLO-specific settings
+nc: 6         # number of classes
+
+# Advanced augmentation (improves character detection)
+augmentation:
+  hsv_h: 0.015  # Hue variation (for colorful characters)
+  hsv_s: 0.7    # Saturation boost
+  hsv_v: 0.4    # Value (brightness)
+  degrees: 15.0 # Rotation (-15 to +15 degrees)
+  translate: 0.1  # Translation (10% of image size)
+  scale: 0.5    # Scale variation
+  shear: 0.0    # Disable shear (characters are upright)
+  perspective: 0.0005  # Small perspective changes
+
+# Image properties (should match your actual images)
+width: 1022   # image width in pixels
+height: 576  # image height in pixels
+depth: 3      # color channels
+
+
